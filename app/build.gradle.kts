@@ -22,7 +22,7 @@ android {
     // release continue instalavel para teste. Quando um keystore estavel for
     // salvo como secret, todos os builds passam a usar a mesma assinatura,
     // e as versoes futuras instalam como atualizacao, preservando os dados.
-    val keystoreFile = System.getenv("KEYSTORE_PATH")?.let { java.io.File(it) }
+    val keystoreFile = System.getenv("KEYSTORE_PATH")?.let { File(it) }
     val hasReleaseKeystore = keystoreFile != null && keystoreFile.exists()
 
     signingConfigs {
